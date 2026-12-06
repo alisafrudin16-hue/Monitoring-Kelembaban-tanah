@@ -1,0 +1,20 @@
+mulai,selesai,kelas,catatan_kejadian
+2026-11-28 13:07:00+07:00,2026-11-28 13:25:00+07:00,udara_kering,Sensor di udara terbuka sebelum penancapan sesi 1 (Kos Purwokerto)
+2026-11-28 13:26:00+07:00,2026-11-28 13:49:00+07:00,tanah_lembab_normal,Pemantauan kondisi tanah lembab stabil hari ke-1
+2026-11-28 13:50:00+07:00,2026-11-28 13:56:00+07:00,udara_kering,Pencabutan probe untuk uji respons udara terbuka
+2026-11-28 13:57:00+07:00,2026-11-28 14:22:00+07:00,tanah_lembab_normal,Pemantauan kondisi tanah lembab stabil hari ke-1 (lanjutan)
+2026-11-28 14:23:00+07:00,2026-11-28 14:29:00+07:00,udara_kering,Pengecekan ulang titik referensi udara kering
+2026-11-28 14:30:00+07:00,2026-11-28 17:44:00+07:00,tanah_lembab_normal,Pemantauan kontinu sore hari ke-1
+2026-11-29 10:01:00+07:00,2026-11-29 10:03:00+07:00,udara_kering,Kalibrasi probe di udara sebelum penancapan hari ke-2
+2026-11-29 10:05:00+07:00,2026-11-29 14:54:00+07:00,tanah_lembab_normal,Pemantauan rutin siang hari ke-2
+2026-11-29 14:55:00+07:00,2026-11-29 15:12:00+07:00,tanah_basah_disiram,Perlakuan penyiraman air pada media tanam hari ke-2
+2026-11-30 09:54:00+07:00,2026-11-30 10:10:00+07:00,tanah_basah_disiram,Penyiraman pagi awal sesi hari ke-3
+2026-11-30 10:11:00+07:00,2026-11-30 17:08:00+07:00,tanah_lembab_normal,Pemantauan fase penyerapan normal hari ke-3
+2026-12-01 06:40:00+07:00,2026-12-01 07:05:00+07:00,tanah_basah_disiram,Penyiraman pagi awal sesi hari ke-4
+2026-12-01 07:31:00+07:00,2026-12-01 17:01:00+07:00,tanah_lembab_normal,Pemantauan siang-sore hari ke-4
+2026-12-02 09:23:00+07:00,2026-12-02 09:45:00+07:00,tanah_basah_disiram,Penyiraman pagi awal sesi hari ke-5
+2026-12-02 09:46:00+07:00,2026-12-02 17:33:00+07:00,tanah_lembab_normal,Pemantauan siang-sore hari ke-5
+2026-12-03 07:37:00+07:00,2026-12-03 07:40:00+07:00,udara_kering,Pengecekan probe di udara sebelum mulai hari ke-6
+2026-12-03 07:42:00+07:00,2026-12-03 17:50:00+07:00,tanah_lembab_normal,Pemantauan sepanjang hari ke-6
+2026-12-04 08:31:00+07:00,2026-12-04 08:50:00+07:00,tanah_basah_disiram,Penyiraman pagi awal sesi hari ke-7
+2026-12-04 08:51:00+07:00,2026-12-04 16:51:00+07:00,tanah_lembab_normal,Pemantauan akhir hari ke-7
